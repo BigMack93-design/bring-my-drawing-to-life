@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bring My Drawing to Life!</title>
+<style>
+:root{font-family:system-ui,sans-serif;color:#202536;background:#f4f7fb}
+body{margin:0;padding:18px;max-width:900px;margin-inline:auto}
+h1{margin-bottom:6px}.panel{background:white;border-radius:16px;padding:16px;margin:14px 0;box-shadow:0 2px 12px #18243a12}
+canvas{width:100%;height:min(58vh,520px);display:block;border:2px dashed #9aa7ba;border-radius:12px;background:white;touch-action:none}
+button,input{font:inherit;margin:5px 4px 5px 0}button{border:0;border-radius:10px;padding:10px 14px;background:#315bd6;color:white}
+button.secondary{background:#596579}#status{min-height:1.5em;font-weight:600}
+</style></head>
+<body>
+<h1>Bring My Drawing to Life!</h1><p>Draw something, then ask a grown-up to help check it.</p>
+<section class="panel">
+<label>Color <input id="color" type="color" value="#253b80"></label>
+<label>Brush <input id="size" type="range" min="2" max="28" value="7"></label>
+<button class="secondary" id="undo">Undo</button><button class="secondary" id="clear">Clear</button>
+<button class="secondary" id="save">Save drawing</button>
+<canvas id="board" width="1200" height="700" aria-label="Drawing area"></canvas>
+<button id="check">Check &amp; recognize</button>
+<p id="status" role="status" aria-live="polite">Your drawing stays on this page until you choose to check it.</p>
+</section><script src="/app.js"></script></body></html>
